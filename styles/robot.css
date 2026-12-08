@@ -1,4 +1,4 @@
-/* BK-RoboLab: teach pendant, trạm, MPE720 */
+/* IMRL Robotlab: teach pendant, trạm, MPE720 */
 :root { --pd-body: #2f3a46; --pd-key: #4a5866; --pd-key-t: #eef2f6; --pd-screen: #f4f7fa; --pd-screen-t: #14202b; }
 :root[data-theme="dark"] { --pd-body: #232b33; --pd-key: #3a4652; --pd-screen: #10161c; --pd-screen-t: #dfe7ee; }
 

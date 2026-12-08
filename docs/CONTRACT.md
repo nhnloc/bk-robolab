@@ -1,4 +1,4 @@
-# BK-RoboLab — Đặc tả kỹ thuật
+# IMRL Robotlab — Đặc tả kỹ thuật
 
 ## 1. Hệ tọa độ & bố trí
 - Hệ robot (BASE): gốc = tâm mặt đáy đế robot; X trước, Y trái, Z lên; mm, độ. Mặt bàn Z = 0 (cao 750 mm so với sàn).

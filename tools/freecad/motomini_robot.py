@@ -1,4 +1,4 @@
-"""BK-RoboLab - shared parts: Yaskawa MotoMINI (parametric, zero pose), lab table, YRC1000micro,
+"""IMRL Robotlab - shared parts: Yaskawa MotoMINI (parametric, zero pose), lab table, YRC1000micro,
 operator-panel devices (toggle switch, small pilot lamp, pushbutton) used by motomini.py / mechatro.py.
 
 Robot frame = FreeCAD world shifted up by the table: robot base bottom centre at (0, 0, Z0).

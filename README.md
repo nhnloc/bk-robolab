@@ -1,4 +1,4 @@
-# BK-RoboLab — Phòng thí nghiệm robot ảo
+# IMRL Robotlab — Phòng thí nghiệm robot ảo
 
 Mô phỏng các bài thí nghiệm của học phần **Thí nghiệm Kỹ thuật Robot** (robot Yaskawa MotoMINI + YRC1000micro, machine controller MP3300, servo Σ-7) chạy hoàn toàn trên trình duyệt: teach pendant ảo, MPE720 ảo (Ladder + Motion), trạm 3D dựng bằng FreeCAD, chấm bài tự động. Cùng hạ tầng với BK-AutoLab (PLC). Phục vụ giảng dạy; không liên kết với Yaskawa.
 

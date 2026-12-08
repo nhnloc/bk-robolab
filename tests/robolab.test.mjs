@@ -1,4 +1,4 @@
-// Kiểm thử BK-RoboLab: động học, INFORM, motion, lời giải mẫu đạt 100, project khởi đầu không đạt.
+// Kiểm thử IMRL Robotlab: động học, INFORM, motion, lời giải mẫu đạt 100, project khởi đầu không đạt.
 //   node tests/robolab.test.mjs
 import assert from 'node:assert/strict';
 import * as K from '../src/robot/kinematics.js';

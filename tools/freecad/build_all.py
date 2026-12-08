@@ -1,4 +1,4 @@
-"""Build every BK-RoboLab machine (run inside the FreeCAD GUI):
+"""Build every IMRL Robotlab machine (run inside the FreeCAD GUI):
     exec(open('<root>/tools/freecad/build_all.py').read())
 or, from the FreeCAD Python console:  import build_all; build_all.main()"""
 import importlib, os, sys

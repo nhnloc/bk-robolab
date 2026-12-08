@@ -40,8 +40,8 @@ function topbar(user, active) {
   const engBadge = h('span.badge.eng-badge', { hidden: true });
   loadEngine().then((e) => { engBadge.hidden = false; engBadge.textContent = e.isFake ? t('app.engineFake') : t('app.engineReal'); engBadge.className = 'badge eng-badge ' + (e.isFake ? 'warn' : 'ok'); engBadge.title = e.isFake ? t('app.engineFakeTip') : ''; });
   return h('header.topbar',
-    h('a.brand', { href: user ? (user.role === 'teacher' ? '#/teacher' : '#/home') : '#/login', 'aria-label': 'BK-RoboLab' },
-      h('span.brand-logo', icon('bolt', { size: 18 })), 'BK-RoboLab', h('small', t('app.tagline'))),
+    h('a.brand', { href: user ? (user.role === 'teacher' ? '#/teacher' : '#/home') : '#/login', 'aria-label': 'IMRL Robotlab' },
+      h('span.brand-logo', icon('bolt', { size: 18 })), 'IMRL Robotlab', h('small', t('app.tagline'))),
     h('nav.topnav', nav.map(([href, label, key]) => h('a', { href, class: active === key ? 'active' : '' }, label))),
     h('span.spacer'),
     h('span.hide-narrow', engBadge),

@@ -108,7 +108,7 @@ export async function loginPage(_, { carry } = {}) {
   const el = h('div.login-page',
     h('div.login-hero',
       h('div.hero-mark', icon('bolt', { size: 40 })),
-      h('h1', 'BK-RoboLab'),
+      h('h1', 'IMRL Robotlab'),
       h('p', t('login.hero')),
       h('ul.hero-list', [t('login.f1'), t('login.f2'), t('login.f3'), t('login.f4')].map((x) => h('li', icon('check', { size: 15 }), x))),
       h('p.small.hero-legal', t('app.legal'))),

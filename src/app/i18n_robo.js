@@ -1,8 +1,8 @@
-// Chuỗi giao diện riêng của BK-RoboLab (ghi đè/bổ sung src/app/i18n.js).
+// Chuỗi giao diện riêng của IMRL Robotlab (ghi đè/bổ sung src/app/i18n.js).
 export const ROBO = {
   vi: {
     'app.tagline': 'Phòng thí nghiệm robot ảo',
-    'app.metaDesc': 'BK-RoboLab — phòng thí nghiệm robot ảo (MotoMINI, YRC1000micro, MP3300) phục vụ giảng dạy; mô phỏng, không liên kết với Yaskawa.',
+    'app.metaDesc': 'IMRL Robotlab — phòng thí nghiệm robot ảo (MotoMINI, YRC1000micro, MP3300) phục vụ giảng dạy; mô phỏng, không liên kết với Yaskawa.',
     'course.title': 'Thí nghiệm Kỹ thuật Robot',
     'part.1': 'Phần 1. Robot công nghiệp MotoMINI',
     'part.2': 'Phần 2. Machine controller MP3300 và giao tiếp robot',
@@ -50,7 +50,7 @@ export const ROBO = {
   },
   en: {
     'app.tagline': 'Virtual robotics lab',
-    'app.metaDesc': 'BK-RoboLab — virtual robotics lab (MotoMINI, YRC1000micro, MP3300) for teaching; a simulation, not affiliated with Yaskawa.',
+    'app.metaDesc': 'IMRL Robotlab — virtual robotics lab (MotoMINI, YRC1000micro, MP3300) for teaching; a simulation, not affiliated with Yaskawa.',
     'course.title': 'Robotics Engineering Lab',
     'part.1': 'Part 1. MotoMINI industrial robot',
     'part.2': 'Part 2. MP3300 machine controller and robot communication',
